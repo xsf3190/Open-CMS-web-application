@@ -19,10 +19,10 @@ Enabling tehnologies include:
 1. a database that securely manages content and the deployment process
 2. a hosting service to store published site assets on a CDN (Content Data Network)
 3. an inline editor for site owners to create and update content
-4. use of rotating JSON Web Tokens for secured access
+4. rotating digitally signed JSON Web Tokens for security
 
 ## Real time user metrics
-Published web pages automatically collect metrics which are pinged back to the database. Site owners can analyze holistic user experience in real time - e.g. total engagement time is reported even when visitors switch tabs and applications during a session. 
+Published web pages automatically collect metrics which are pinged back to the database. Site owners can analyze holistic user experience in real time - e.g. total engagement time is accumulated even when visitors switch tabs and applications during a session. 
 
 Metrics include:
 
@@ -43,9 +43,9 @@ Session identifiers are stored hashed in the database thereby avoiding the need 
 The database exclusively uses post-quantum cryptography algorithms for both hashing and creating digital signatures.
 
 ## Performance
-Averaging less than 2 seconds for first time page visits requires a lot of optimisation. Fonts, for example, are created containing only the characters actually used in the content. Use of complementary fonts for headings and text can lend a web site a great deal of personality.
+At the 90th percentile the last 20'000 first time visits recorded **1.9** seconds waiting time for the visitor to start engaging with the content - actually it's the Largest Contentful Paint metric which search engines use as a factor in their site ranking algorithm. Google, for example, only ranks sites well if their LCP is 2.5 seconds or less. Only about 50% of sites currently achieve this.
 
-All font files are self-hosted. This is particlulary important for mobile visitors where DNS lookups are kept to a minimum. It's also important in countries like Germany where GDPR imposes legal restrictions on accessing resources that capture visitors' IP address and user agent.
+Optimal web performance is basically a result of delivering the fewest number of assets from the smallest number of origins at the lowest possible weight at the right time in the right order. The metric that most effects LCP is the weight of javascript. Sites that depend heavily on large javascript files
 
 ## Accessibility
 The CMS prevents sites from being published when content fails minimum accessibility requirements - e.g. all images must include an alternative description.
