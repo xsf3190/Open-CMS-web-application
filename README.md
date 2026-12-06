@@ -1,33 +1,46 @@
 # OPEN CMS WEB APPLICATION
-With most web pages now downloading over 2MB of data (2024 Web Almanac), the internet has become the preserve of the rich. Access to web pages is denied to most in the developing world because developers and website builders have assumed that increasingly powerful devices and expansion of 5g networks will more than compensate their profligacy.
+With most web pages now downloading almost 3MB of data (2026 Web Almanac), the internet has become the preserve of the rich. Access to web pages is denied to most in the developing world because developers and website builders have assumed that increasingly powerful devices and expansion of 5g networks will more than compensate their profligacy.
 
-Javascript frameworks have had a devastating effect on the accessibility of web sites built with those technologies. While downloading 2MB on a 5G network in San Francisco will work fine, in Cape Town even on a 4G network most visitors will give up.
+Javascript frameworks have had a devastating effect on the accessibility of web sites built with those technologies. While downloading 2MB on a 5G network in San Francisco will work fine, in Cape Town, South Africa even on a 4G network most visitors will likely give up.
 
-Although mostly ignored, the problem is well understood - web pages simply send too much data for receiving browsers to handle efficiently. Images are not the main problem - it's javascript either in the form of frameworks or plugins that make users' devices work too hard.
+Although mostly ignored, the problem is well understood - web pages simply send too much data for receiving browsers to handle efficiently. Large volumes of javascript either in the form of frameworks or plugins make users' devices work too hard, harming the environment and constraining economic growth in the process.
 
-This CMS project aims to provide a simple interface for individuals to create and publish web sites at minimal cost to their visitors. The aim is to create maximum 100KB pages with minimal javascript that users can engage with in less than 2 seconds on 4G mobile networks.
+This project offers a solution in the form of a web application for individuals of all ailities to create, publish and maintain web sites. With content managed in a database (i.e. not Github), the deployment process automatically produces highly optimised pages ensuring the vast majority of site visitors engage with the content in less than 2 seconds even on mobile networks.
 
-## Self-editing web sites
-CMS users edit the content of their web pages in situ on an editor web site - a companion site to their domain web site. They edit and publish their editor site until ready to push the content to their domain. 
+## Inline editing
+Subscribing users get an editor web site. Optionally they can link their Editor site to a Live site through a domain. 
 
-In this way, live and editor sites are maintained separately with their content stored in a central CMS database. 
+They edit and publish their editor site until ready to push the content to their Live site at which point both sites' content is identical.
 
-The enabling tehnologies for this to happen include:
+In this way, live and editor sites are always physically separate whilst connected logically in the database. Only the registered owner can change content in their editor site and decide when that content is published on their Live site.
 
-1. a database that securely controls web page content
-2. a hosting service to receive published assets
-3. an inline editor for site owners to easily create and update content
+Enabling tehnologies include:
+
+1. a database that securely manages content and the deployment process
+2. a hosting service to store published site assets on a CDN (Content Data Network)
+3. an inline editor for site owners to create and update content
 4. use of rotating JSON Web Tokens for secured access
 
-## Personality and Design Choice
-Website owners can choose from almost 2000 Google fonts for headings, text and logo. 
+## Real time user metrics
+Published web pages automatically collect metrics which are pinged back to the database. Site owners can analyze holistic user experience in real time - e.g. total engagement time is reported even when visitors switch tabs and applications during a session. 
 
-## Performance Metrics
-Published web pages are deployed with a script that automatically collects performance metrics which are pinged back to the database and made available to the website owner in order to monitor performance trends. Metrics include Google Core Web Vitals.
+Metrics include:
 
-For most site owners, the most important metrics are not performance related. Rather, they are interested in how long visitors spend on each page, in what order did they visit other pages on the site, where did they connect from, how were they referred.
+1. Core Web Vitals
+2. Time and approximate location
+3. Page weight and number of downloaded assets
+4. First time visitor indication
+5. Referring site
+6. Elapsed time that content was visible
+7. Maximum scroll depth
+8. Order of pages visited in a session
+9. Type of connection and download speed
+10. Browser and operating system
+11. Screen dimensions, timezone and language
 
-Our script is about 4KB in size which contrasts well with Google tag manager that weights in at over 140KB although we don't clam to rival its functionality. It's simply a matter of providing significant information value at the lowest cost possible without unwittingly revealing the visitor's identity. No cookies are used in sites created with the CMS nor are visitors' IP addresses stored thereby avoiding the need for annoying cookie consent forms.
+Session identifiers are stored hashed in the database thereby avoiding the need for cookie consent forms. Editor and Live sites are fully compliant with GDPR.
+
+The database exclusively uses post-quantum cryptography algorithms for both hashing and creating digital signatures.
 
 ## Performance
 Averaging less than 2 seconds for first time page visits requires a lot of optimisation. Fonts, for example, are created containing only the characters actually used in the content. Use of complementary fonts for headings and text can lend a web site a great deal of personality.
