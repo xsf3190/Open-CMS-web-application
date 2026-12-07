@@ -1,11 +1,11 @@
 # OPEN CMS WEB APPLICATION
-With most web pages now downloading almost 3MB of data (2026 Web Almanac), the internet has become the preserve of the rich. Access to web pages is denied to most in the developing world because developers and website builders have assumed that increasingly powerful devices and expansion of 5g networks will more than compensate their profligacy.
+With most web pages now downloading almost 3MB of data (2026 Web Almanac), the internet has become the preserve of the rich. Access to web pages is denied to most in the developing world because developers and website builders have assumed that increasingly powerful devices and expansion of 5g networks will compensate their profligacy.
 
-Javascript frameworks have had a devastating effect on the accessibility of web sites built with those technologies. While downloading 2MB on a 5G network in San Francisco will work fine, in Cape Town, South Africa even on a 4G network most visitors will likely give up.
+Javascript frameworks and plugins have a terrible effect on web site performance by inconsiderately forcing visitors' devices to work unreasonably hard. Batteries and data plans are rapidly depleted while causing considerable harm to the environment. This also constrains economic growth as fewer people are able to access services and information through the internet. AI falls short because it's been trained to use the ubiquitous React javascript framework - mobile devices won't download javascript-heavy sites in less than 5 seconds. Studies, even by Google, have shown that most people give up after waiting longer than 3 seconds for a site to load.
 
-Although mostly ignored, the problem is well understood - web pages simply send too much data for receiving browsers to handle efficiently. Large volumes of javascript either in the form of frameworks or plugins make users' devices work too hard, harming the environment and constraining economic growth in the process.
+This project is a web application that people of all abilities can use to create and publish as many web sites as they like. 
 
-This project offers a solution in the form of a web application for individuals of all ailities to create, publish and maintain web sites. With content managed in a database (i.e. not Github), the deployment process automatically produces highly optimised pages ensuring the vast majority of site visitors engage with the content in less than 2 seconds even on mobile networks.
+With content managed in a database (i.e. not Github), the deployment process automatically produces highly optimised pages ensuring the vast majority of site visitors engage with the content in less than 2 seconds even on mobile networks.
 
 ## Inline editing
 Subscribing users get an editor web site. Optionally they can link their Editor site to a Live site through a domain. 
