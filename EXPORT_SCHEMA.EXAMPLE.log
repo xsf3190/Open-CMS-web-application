@@ -1,66 +1,66 @@
-13-DEC-26 00:00:27.931: Starting "EXAMPLE"."EXPORT_SCHEMA_47580":  
-13-DEC-26 00:00:32.322: Processing object type SCHEMA_EXPORT/TABLE/TABLE_DATA
-13-DEC-26 00:00:32.673: Processing object type SCHEMA_EXPORT/PACKAGE/PACKAGE_BODY
-13-DEC-26 00:00:33.467: Processing object type SCHEMA_EXPORT/PRE_SCHEMA/PROCACT_SCHEMA/LOGREP
-13-DEC-26 00:00:34.715: Processing object type SCHEMA_EXPORT/SEQUENCE/SEQUENCE
-13-DEC-26 00:00:42.037: Processing object type SCHEMA_EXPORT/TABLE/TABLE
-13-DEC-26 00:00:58.235: Processing object type SCHEMA_EXPORT/TABLE/COMMENT
-13-DEC-26 00:00:58.514: Processing object type SCHEMA_EXPORT/TABLE/IDENTITY_COLUMN
-13-DEC-26 00:00:59.170: Processing object type SCHEMA_EXPORT/PACKAGE/PACKAGE_SPEC
-13-DEC-26 00:01:00.140: Processing object type SCHEMA_EXPORT/PACKAGE/COMPILE_PACKAGE/PACKAGE_SPEC/ALTER_PACKAGE_SPEC
-13-DEC-26 00:01:02.806: Processing object type SCHEMA_EXPORT/VIEW/VIEW
-13-DEC-26 00:01:03.672: Processing object type SCHEMA_EXPORT/TABLE/INDEX/INDEX
-13-DEC-26 00:01:08.025: Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/CONSTRAINT
-13-DEC-26 00:01:09.572: Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/REF_CONSTRAINT
-13-DEC-26 00:01:12.013: Processing object type SCHEMA_EXPORT/POST_SCHEMA/PROCACT_SCHEMA/LBAC_EXP
-13-DEC-26 00:01:12.493: . . exported "EXAMPLE"."PAGE_HIT"                          1.3 MB   18768 rows
-13-DEC-26 00:01:12.565: . . exported "EXAMPLE"."WEBSITE_FONT"                     35.5 KB      60 rows
-13-DEC-26 00:01:12.667: . . exported "EXAMPLE"."ASSET"                           485.4 KB   21691 rows
-13-DEC-26 00:01:12.857: . . exported "EXAMPLE"."ARTICLE"                         704.2 KB     720 rows
-13-DEC-26 00:01:12.924: . . exported "EXAMPLE"."TEMP_ARTICLE"                     10.5 KB       1 rows
-13-DEC-26 00:01:12.980: . . exported "EXAMPLE"."ICON"                             13.9 KB      25 rows
-13-DEC-26 00:01:13.072: . . exported "EXAMPLE"."IP_LOOKUP_HASH"                  427.8 KB   13424 rows
-13-DEC-26 00:01:13.148: . . exported "EXAMPLE"."WEBSITE_ARTICLE"                  14.6 KB      69 rows
-13-DEC-26 00:01:13.225: . . exported "EXAMPLE"."FONT"                            125.3 KB    1951 rows
-13-DEC-26 00:01:13.300: . . exported "EXAMPLE"."GOOGLE_FONT"                     120.4 KB    1951 rows
-13-DEC-26 00:01:13.350: . . exported "EXAMPLE"."LANGUAGE"                          7.1 KB      18 rows
-13-DEC-26 00:01:13.403: . . exported "EXAMPLE"."LOG"                               5.3 KB       6 rows
-13-DEC-26 00:01:13.481: . . exported "EXAMPLE"."USAGE"                            52.6 KB    1752 rows
-13-DEC-26 00:01:13.540: . . exported "EXAMPLE"."BROWSER_LOOKUP"                   38.6 KB    1097 rows
-13-DEC-26 00:01:13.603: . . exported "EXAMPLE"."WEBSITE_FILES"                    20.5 KB     340 rows
-13-DEC-26 00:01:13.680: . . exported "EXAMPLE"."WEBSITE"                          11.6 KB      25 rows
-13-DEC-26 00:01:13.737: . . exported "EXAMPLE"."ARTICLE_CHARS"                    17.2 KB     427 rows
-13-DEC-26 00:01:13.785: . . exported "EXAMPLE"."FONT_AXES"                        12.2 KB    1557 rows
-13-DEC-26 00:01:13.839: . . exported "EXAMPLE"."WEBSITE_CPU"                      13.2 KB     278 rows
-13-DEC-26 00:01:13.889: . . exported "EXAMPLE"."FONT_STATIC_WGHT"                 11.7 KB    2331 rows
-13-DEC-26 00:01:13.941: . . exported "EXAMPLE"."FONT_METADATA"                     8.8 KB      53 rows
-13-DEC-26 00:01:13.999: . . exported "EXAMPLE"."SECURITY_LOG"                        7 KB      93 rows
-13-DEC-26 00:01:14.056: . . exported "EXAMPLE"."TEMP_WEBSITE_FONT"                 6.6 KB      46 rows
-13-DEC-26 00:01:14.108: . . exported "EXAMPLE"."USERS"                             8.2 KB      23 rows
-13-DEC-26 00:01:14.160: . . exported "EXAMPLE"."NETLIFY_DNS_RECORD"                6.8 KB      40 rows
-13-DEC-26 00:01:14.215: . . exported "EXAMPLE"."FINGERPRINT"                       8.1 KB      54 rows
-13-DEC-26 00:01:14.267: . . exported "EXAMPLE"."JWKS_KEY_CACHE"                      7 KB       6 rows
-13-DEC-26 00:01:14.317: . . exported "EXAMPLE"."NETLIFY_SITE"                      7.2 KB      37 rows
-13-DEC-26 00:01:14.368: . . exported "EXAMPLE"."STYLES"                            6.2 KB      58 rows
-13-DEC-26 00:01:14.419: . . exported "EXAMPLE"."FONT_AXES_VALUE"                   6.2 KB      92 rows
-13-DEC-26 00:01:14.467: . . exported "EXAMPLE"."REFRESH_TOKEN_NEW"                 7.3 KB      47 rows
-13-DEC-26 00:01:14.515: . . exported "EXAMPLE"."REFRESH_TOKEN"                       7 KB      42 rows
-13-DEC-26 00:01:14.571: . . exported "EXAMPLE"."WEBSITE_CHARS"                     5.5 KB      16 rows
-13-DEC-26 00:01:14.628: . . exported "EXAMPLE"."ARTICLE_MESSAGE"                   5.7 KB      23 rows
-13-DEC-26 00:01:14.675: . . exported "EXAMPLE"."ASSET_USED"                        5.5 KB     107 rows
-13-DEC-26 00:01:14.724: . . exported "EXAMPLE"."NETLIFY_FILE"                      5.4 KB      14 rows
-13-DEC-26 00:01:14.775: . . exported "EXAMPLE"."NETLIFY_DNS_ZONE"                  5.4 KB      12 rows
-13-DEC-26 00:01:14.826: . . exported "EXAMPLE"."NETLIFY_DNS_ZONE_SERVER"             5 KB      48 rows
-13-DEC-26 00:01:14.873: . . exported "EXAMPLE"."WEBSITE_VISITOR"                   4.9 KB       1 rows
-13-DEC-26 00:01:14.925: . . exported "EXAMPLE"."API_CREDENTIAL"                    5.5 KB      10 rows
-13-DEC-26 00:01:15.015: . . exported "EXAMPLE"."WEBSITE_ARTICLE_STYLES"            4.8 KB       4 rows
-13-DEC-26 00:01:15.064: . . exported "EXAMPLE"."WEBSITE_STYLES"                    4.8 KB       3 rows
-13-DEC-26 00:01:15.110: . . exported "EXAMPLE"."ARTICLE_LINK"                      4.8 KB      51 rows
-13-DEC-26 00:01:15.160: . . exported "EXAMPLE"."TEMP"                              4.8 KB       9 rows
-13-DEC-26 00:01:15.168: . . exported "EXAMPLE"."DBTOOLS$EXECUTION_HISTORY"           0 KB       0 rows
-13-DEC-26 00:01:15.174: . . exported "EXAMPLE"."ES_MODULES_FONTS"                    0 KB       0 rows
-13-DEC-26 00:01:17.279: Master table "EXAMPLE"."EXPORT_SCHEMA_47580" successfully loaded/unloaded
-13-DEC-26 00:01:17.412: ******************************************************************************
-13-DEC-26 00:01:17.413: Dump file set for EXAMPLE.EXPORT_SCHEMA_47580 is:
-13-DEC-26 00:01:17.413:   /u03/dbfs/1E20BEEAF2C0BC4DE063ED5D000AE048/data/dpdump/EXPORT_SCHEMA.EXAMPLE.dmp
-13-DEC-26 00:01:17.425: Job "EXAMPLE"."EXPORT_SCHEMA_47580" successfully completed at Sun Dec 13 00:01:17 2026 elapsed 0 00:00:54
+14-DEC-26 00:00:26.557: Starting "EXAMPLE"."EXPORT_SCHEMA_47820":  
+14-DEC-26 00:00:30.550: Processing object type SCHEMA_EXPORT/TABLE/TABLE_DATA
+14-DEC-26 00:00:30.819: Processing object type SCHEMA_EXPORT/PACKAGE/PACKAGE_BODY
+14-DEC-26 00:00:31.435: Processing object type SCHEMA_EXPORT/PRE_SCHEMA/PROCACT_SCHEMA/LOGREP
+14-DEC-26 00:00:32.504: Processing object type SCHEMA_EXPORT/SEQUENCE/SEQUENCE
+14-DEC-26 00:00:39.810: Processing object type SCHEMA_EXPORT/TABLE/TABLE
+14-DEC-26 00:00:54.388: Processing object type SCHEMA_EXPORT/TABLE/COMMENT
+14-DEC-26 00:00:54.666: Processing object type SCHEMA_EXPORT/TABLE/IDENTITY_COLUMN
+14-DEC-26 00:00:55.244: Processing object type SCHEMA_EXPORT/PACKAGE/PACKAGE_SPEC
+14-DEC-26 00:00:56.138: Processing object type SCHEMA_EXPORT/PACKAGE/COMPILE_PACKAGE/PACKAGE_SPEC/ALTER_PACKAGE_SPEC
+14-DEC-26 00:00:58.715: Processing object type SCHEMA_EXPORT/VIEW/VIEW
+14-DEC-26 00:00:59.560: Processing object type SCHEMA_EXPORT/TABLE/INDEX/INDEX
+14-DEC-26 00:01:03.689: Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/CONSTRAINT
+14-DEC-26 00:01:05.199: Processing object type SCHEMA_EXPORT/TABLE/CONSTRAINT/REF_CONSTRAINT
+14-DEC-26 00:01:07.360: Processing object type SCHEMA_EXPORT/POST_SCHEMA/PROCACT_SCHEMA/LBAC_EXP
+14-DEC-26 00:01:07.755: . . exported "EXAMPLE"."PAGE_HIT"                          1.3 MB   18768 rows
+14-DEC-26 00:01:07.812: . . exported "EXAMPLE"."WEBSITE_FONT"                     35.5 KB      60 rows
+14-DEC-26 00:01:07.896: . . exported "EXAMPLE"."ASSET"                           485.4 KB   21691 rows
+14-DEC-26 00:01:08.032: . . exported "EXAMPLE"."ARTICLE"                         704.2 KB     720 rows
+14-DEC-26 00:01:08.090: . . exported "EXAMPLE"."TEMP_ARTICLE"                     10.5 KB       1 rows
+14-DEC-26 00:01:08.139: . . exported "EXAMPLE"."ICON"                             13.9 KB      25 rows
+14-DEC-26 00:01:08.229: . . exported "EXAMPLE"."IP_LOOKUP_HASH"                  427.8 KB   13424 rows
+14-DEC-26 00:01:08.279: . . exported "EXAMPLE"."WEBSITE_ARTICLE"                  14.6 KB      69 rows
+14-DEC-26 00:01:08.345: . . exported "EXAMPLE"."FONT"                            125.3 KB    1951 rows
+14-DEC-26 00:01:08.410: . . exported "EXAMPLE"."GOOGLE_FONT"                     120.4 KB    1951 rows
+14-DEC-26 00:01:08.455: . . exported "EXAMPLE"."LANGUAGE"                          7.1 KB      18 rows
+14-DEC-26 00:01:08.501: . . exported "EXAMPLE"."LOG"                               5.3 KB       6 rows
+14-DEC-26 00:01:08.556: . . exported "EXAMPLE"."USAGE"                            52.6 KB    1752 rows
+14-DEC-26 00:01:08.602: . . exported "EXAMPLE"."BROWSER_LOOKUP"                   38.6 KB    1097 rows
+14-DEC-26 00:01:08.650: . . exported "EXAMPLE"."WEBSITE_FILES"                    20.5 KB     340 rows
+14-DEC-26 00:01:08.701: . . exported "EXAMPLE"."WEBSITE"                          11.6 KB      25 rows
+14-DEC-26 00:01:08.746: . . exported "EXAMPLE"."ARTICLE_CHARS"                    17.2 KB     427 rows
+14-DEC-26 00:01:08.790: . . exported "EXAMPLE"."FONT_AXES"                        12.2 KB    1557 rows
+14-DEC-26 00:01:08.837: . . exported "EXAMPLE"."WEBSITE_CPU"                      13.2 KB     278 rows
+14-DEC-26 00:01:08.882: . . exported "EXAMPLE"."FONT_STATIC_WGHT"                 11.7 KB    2331 rows
+14-DEC-26 00:01:08.928: . . exported "EXAMPLE"."FONT_METADATA"                     8.8 KB      53 rows
+14-DEC-26 00:01:08.973: . . exported "EXAMPLE"."SECURITY_LOG"                        7 KB      93 rows
+14-DEC-26 00:01:09.017: . . exported "EXAMPLE"."TEMP_WEBSITE_FONT"                 6.6 KB      46 rows
+14-DEC-26 00:01:09.060: . . exported "EXAMPLE"."USERS"                             8.2 KB      23 rows
+14-DEC-26 00:01:09.103: . . exported "EXAMPLE"."NETLIFY_DNS_RECORD"                6.8 KB      40 rows
+14-DEC-26 00:01:09.147: . . exported "EXAMPLE"."FINGERPRINT"                       8.1 KB      54 rows
+14-DEC-26 00:01:09.191: . . exported "EXAMPLE"."JWKS_KEY_CACHE"                      7 KB       6 rows
+14-DEC-26 00:01:09.235: . . exported "EXAMPLE"."NETLIFY_SITE"                      7.2 KB      37 rows
+14-DEC-26 00:01:09.279: . . exported "EXAMPLE"."STYLES"                            6.2 KB      58 rows
+14-DEC-26 00:01:09.323: . . exported "EXAMPLE"."FONT_AXES_VALUE"                   6.2 KB      92 rows
+14-DEC-26 00:01:09.365: . . exported "EXAMPLE"."REFRESH_TOKEN_NEW"                 7.3 KB      47 rows
+14-DEC-26 00:01:09.409: . . exported "EXAMPLE"."REFRESH_TOKEN"                       7 KB      42 rows
+14-DEC-26 00:01:09.454: . . exported "EXAMPLE"."WEBSITE_CHARS"                     5.5 KB      16 rows
+14-DEC-26 00:01:09.499: . . exported "EXAMPLE"."ARTICLE_MESSAGE"                   5.7 KB      23 rows
+14-DEC-26 00:01:09.542: . . exported "EXAMPLE"."ASSET_USED"                        5.5 KB     107 rows
+14-DEC-26 00:01:09.585: . . exported "EXAMPLE"."NETLIFY_FILE"                      5.4 KB      14 rows
+14-DEC-26 00:01:09.626: . . exported "EXAMPLE"."NETLIFY_DNS_ZONE"                  5.4 KB      12 rows
+14-DEC-26 00:01:09.669: . . exported "EXAMPLE"."NETLIFY_DNS_ZONE_SERVER"             5 KB      48 rows
+14-DEC-26 00:01:09.714: . . exported "EXAMPLE"."WEBSITE_VISITOR"                   4.9 KB       1 rows
+14-DEC-26 00:01:09.758: . . exported "EXAMPLE"."API_CREDENTIAL"                    5.5 KB      10 rows
+14-DEC-26 00:01:09.801: . . exported "EXAMPLE"."WEBSITE_ARTICLE_STYLES"            4.8 KB       4 rows
+14-DEC-26 00:01:09.841: . . exported "EXAMPLE"."WEBSITE_STYLES"                    4.8 KB       3 rows
+14-DEC-26 00:01:09.886: . . exported "EXAMPLE"."ARTICLE_LINK"                      4.8 KB      51 rows
+14-DEC-26 00:01:09.929: . . exported "EXAMPLE"."TEMP"                              4.8 KB       9 rows
+14-DEC-26 00:01:09.934: . . exported "EXAMPLE"."DBTOOLS$EXECUTION_HISTORY"           0 KB       0 rows
+14-DEC-26 00:01:09.941: . . exported "EXAMPLE"."ES_MODULES_FONTS"                    0 KB       0 rows
+14-DEC-26 00:01:11.883: Master table "EXAMPLE"."EXPORT_SCHEMA_47820" successfully loaded/unloaded
+14-DEC-26 00:01:12.017: ******************************************************************************
+14-DEC-26 00:01:12.018: Dump file set for EXAMPLE.EXPORT_SCHEMA_47820 is:
+14-DEC-26 00:01:12.018:   /u03/dbfs/1E20BEEAF2C0BC4DE063ED5D000AE048/data/dpdump/EXPORT_SCHEMA.EXAMPLE.dmp
+14-DEC-26 00:01:12.030: Job "EXAMPLE"."EXPORT_SCHEMA_47820" successfully completed at Mon Dec 14 00:01:12 2026 elapsed 0 00:00:50
